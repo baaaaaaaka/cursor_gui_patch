@@ -114,3 +114,4 @@ Automatically updated by CI.
 | 3.32.10 | 0d3b96e4 | 2026-11-30 | download_failed |
 | 3.32.23 | faf07e4c | 2026-11-30 | download_failed |
 | 3.32.24 | 35373c21 | 2026-12-02 | download_failed |
+| 3.32.25 | d3b7354f | 2026-12-03 | download_failed |
