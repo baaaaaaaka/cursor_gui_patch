@@ -119,3 +119,4 @@ Automatically updated by CI.
 | 3.33.34 | da7d658e | 2026-12-08 | download_failed |
 | 3.33.38 | a8bfc87b | 2026-12-10 | download_failed |
 | 3.34.8 | c46d33c7 | 2026-12-11 | download_failed |
+| 3.34.14 | 7150af14 | 2026-12-12 | download_failed |
