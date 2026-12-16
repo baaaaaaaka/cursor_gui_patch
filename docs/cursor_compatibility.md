@@ -120,4 +120,4 @@ Automatically updated by CI.
 | 3.33.38 | a8bfc87b | 2026-12-10 | download_failed |
 | 3.34.8 | c46d33c7 | 2026-12-11 | download_failed |
 | 3.34.14 | 7150af14 | 2026-12-14 | download_failed |
-| 3.34.23 | 33714e40 | 2026-12-15 | download_failed |
+| 3.34.23 | 33714e40 | 2026-12-16 | download_failed |
