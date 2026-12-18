@@ -122,3 +122,4 @@ Automatically updated by CI.
 | 3.34.14 | 7150af14 | 2026-12-14 | download_failed |
 | 3.34.23 | 33714e40 | 2026-12-16 | download_failed |
 | 3.35.4 | 212f328b | 2026-12-18 | download_failed |
+| 3.35.11 | 5f33098f | 2026-12-18 | download_failed |
